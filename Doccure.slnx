@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/ApiGateway/">
+    <Project Path="ApiGateway/Doccure.Gateway/Doccure.Gateway.csproj" Id="1bb411c0-da2f-449b-9c98-28e657dac5c9" />
+  </Folder>
+  <Folder Name="/Frontends/">
+    <Project Path="Frontends/Doccure.WebUI/Doccure.WebUI.csproj" Id="a9c62602-cad1-4be1-bd46-3da49b6bddf9" />
+  </Folder>
+  <Folder Name="/Microservices/">
+    <Project Path="Microservices/Doccure.AppointmentService/Doccure.AppointmentService.csproj" Id="79cbbdab-14dc-49a9-b83f-55f3a1bae580" />
+    <Project Path="Microservices/Doccure.BranchService/Doccure.BranchService.csproj" />
+    <Project Path="Microservices/Doccure.DoctorService/Doccure.DoctorService.csproj" />
+    <Project Path="Microservices/Doccure.IdentityService/Doccure.IdentityService.csproj" Id="5be3078d-0a0c-4b4d-81c3-318fc2764301" />
+    <Project Path="Microservices/Doccure.MarketService/Doccure.MarketService.csproj" Id="ed3a6276-a287-4b64-8b74-d3fe96ed1851" />
+    <Project Path="Microservices/Doccure.OrderService/Doccure.OrderService.csproj" />
+    <Project Path="Microservices/Doccure.PatientService/Doccure.PatientService.csproj" Id="58d642f4-2b23-42c8-aff2-dd93cb246f31" />
+    <Project Path="Microservices/Doccure.PharmacyService/Doccure.PharmacyService.csproj" Id="c3c1596b-48e5-4d4e-b637-28c9e9fd2956" />
+    <Project Path="Microservices/Doccure.PrescriptionService/Doccure.PrescriptionService.csproj" Id="05dcdc11-473c-47ad-b519-1830f947d666" />
+    <Project Path="Microservices/Doccure.QueueService/Doccure.QueueService.csproj" Id="dab8ec47-6ecc-4582-ac99-8fac1569cb8d" />
+    <Project Path="Microservices/Doccure.ReviewService/Doccure.ReviewService.csproj" Id="8add1db2-f2a9-49e8-a073-160f36256faa" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+</Solution>
